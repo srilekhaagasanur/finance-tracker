@@ -1,0 +1,31 @@
+Image: dashboard-visual.png
+Source: https://unsplash.com/photos/a-bar-chart-is-shown-on-a-blue-background-vVHXeu0YNbk
+License: https://unsplash.com/license
+
+Image: budget-management.png
+Source: https://unsplash.com/photos/fan-of-100-us-dollar-banknotes-lCPhGxs7pww
+License: https://unsplash.com/license
+
+Image: transaction-entry.png
+Source: https://unsplash.com/s/photos/writing-on-paper
+License: https://unsplash.com/license
+
+Image: detailed-reports.png
+Source: https://unsplash.com/s/photos/chart
+License: https://unsplash.com/license
+
+Image: dark-mode.png
+Source: https://unsplash.com/s/photos/half-moon-yellow
+License: https://unsplash.com/license
+
+Image: responsive-design.png
+Source: https://unsplash.com/s/photos/responsive-design
+License: https://unsplash.com/license
+
+Image: income.png
+Source: https://unsplash.com/s/photos/income
+License: https://unsplash.com/license
+
+Image: expense.png
+Source: https://unsplash.com/s/photos/expense
+License: https://unsplash.com/license
